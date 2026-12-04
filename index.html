@@ -161,7 +161,15 @@ function grupo(attr,set){
     set(b.dataset[attr]);pintar();
   }));
 }
-grupo('cond',v=>cond=v);
+// .../#usadas abre directo en usadas; el botón también cambia la dirección.
+const condDeHash=()=>/^#usadas?$/i.test(location.hash)?'usada':'nueva';
+function ponerCond(v){
+  cond=v;
+  document.querySelectorAll('[data-cond]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.cond===v));
+}
+grupo('cond',v=>{cond=v;history.replaceState(null,'',v==='usada'?'#usadas':location.pathname+location.search)});
+ponerCond(condDeHash());
+addEventListener('hashchange',()=>{ponerCond(condDeHash());pintar()});
 grupo('marca',v=>marca=v);
 $('#buscar').addEventListener('input',pintar);
 document.querySelectorAll('th').forEach(th=>{

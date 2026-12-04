@@ -29,6 +29,8 @@ python -m http.server 8000   # y abrir http://localhost:8000
 
 Abriendo `index.html` directo con doble clic no carga los datos: el navegador no deja leer archivos locales.
 
+Publicada: https://yat320.github.io/argentina-bestvaluegpu/ (nuevas) y https://yat320.github.io/argentina-bestvaluegpu/#usadas (usadas). Los botones Nuevas y Usadas cambian la dirección, así que se puede pasar el link de lo que se está viendo.
+
 ## Cómo actualizar los precios
 
 Los precios se juntan en una PC con IP de casa: Mercado Libre bloquea las IPs de servidores y de la nube (incluido GitHub Actions).
