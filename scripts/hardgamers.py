@@ -37,9 +37,17 @@ PAUSA = 5  # Crawl-delay de su robots.txt
 CHIP = re.compile(r"\b(RTX|GTX|RX|ARC)\s*-?\s*([A-Z]?\d{3,4})(?:\s*(TI|SUPER|XTX|XT|GRE))?\b")
 MEMORIA = re.compile(r"\b(\d{1,2})\s*GB?\b")  # "8GB", "8 GB" y "8G"
 # Títulos que nombran la placa pero no son una placa suelta.
+# La caja sola: "Caja vacía RTX 3080", "Solo caja", o un título que empieza
+# con "Caja". "Con caja" / "Caja original" al final es una placa con su caja.
 NO_ES_PLACA = re.compile(
+    r"^\s*CAJA\b|"
     r"\b(NOTEBOOK|LAPTOP|PC\s+(GAMER|ARMADA)|COMBO|KIT|COOLER|FAN|VENTILADOR|"
-    r"SOPORTE|BACKPLATE|WATERBLOCK|RISER|CABLE|FUENTE|GABINETE|CAJA)\b"
+    r"SOPORTE|BACKPLATE|WATERBLOCK|RISER|CABLE|FUENTE|GABINETE|CAJA\s+VAC[IÍ]A|SOLO\s+CAJA)\b"
+)
+# "Single Fan", "Dual Fan", "3 Fan", "Triple Cooler" describen la placa, no son
+# un repuesto: se sacan del título antes de buscar NO_ES_PLACA.
+VENTILADORES_DE_PLACA = re.compile(
+    r"\b(SINGLE|DUAL|DOBLE|TRIPLE|TWIN|DOS|TRES|[1-3]\s*X?)[\s-]*(FANS?|VENTILADOR(ES)?|COOLERS?)\b"
 )
 
 
@@ -57,7 +65,7 @@ def cargar_gpus():
 def placa_de(titulo, gpus):
     """La placa de gpus.json que corresponde al título, o None."""
     t = titulo.upper()
-    if NO_ES_PLACA.search(t):
+    if NO_ES_PLACA.search(VENTILADORES_DE_PLACA.sub(" ", t)):
         return None
     k = clave(t)
     if not k:
