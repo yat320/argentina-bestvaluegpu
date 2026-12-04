@@ -19,7 +19,7 @@ Es una página estática (`index.html`) que lee dos archivos:
 
 La página muestra cada fuente con su fecha arriba de la tabla. `busqueda` es adónde lleva el link del precio (`{q}` es el nombre de la placa); sin eso, va al listado de Mercado Libre. Con `"ejemplo": true` la página avisa que los precios no son reales.
 
-**Hoy:** las nuevas tienen precios reales de HardGamers, que se actualizan solos todos los días; las usadas todavía no tienen fuente; los puntajes de 3DMark son aproximados.
+**Hoy:** las nuevas tienen precios reales de HardGamers, que se actualizan solos todos los días; las usadas salen de Mercado Libre corriendo `./scripts/usadas.sh` desde una PC; los puntajes de 3DMark son aproximados.
 
 ## Cómo verla
 
@@ -50,7 +50,17 @@ El workflow `.github/workflows/precios.yml` hace esto todos los días a las 6:17
 
 `--categoria` recorre `/search?category=placas-de-video` página por página con 5 s entre pedidos, el Crawl-delay de su robots.txt. También acepta páginas guardadas o URLs sueltas. A diferencia de Mercado Libre, HardGamers responde desde servidores en la nube.
 
-Cada fila lleva el link a la página del producto en HardGamers, que muestra la tienda. Las usadas siguen saliendo de Mercado Libre.
+Cada fila lleva el link a la página del producto en HardGamers, que muestra la tienda.
+
+### Desde Mercado Libre (placas usadas)
+
+Desde una PC con IP de casa, en la carpeta del repo:
+
+```bash
+./scripts/usadas.sh
+```
+
+Baja lo último del repo, busca cada placa en el listado de Mercado Libre con el filtro Usado (`scripts/mercadolibre.py`, unos minutos), arma los precios de usadas sin tocar los de nuevas y sube el cambio. Si encuentra menos de 30 publicaciones no actualiza nada; el detalle queda en `data/usadas.log`.
 
 ## Historia
 

@@ -26,3 +26,7 @@ Thumbs.db
 
 # CSV intermedio de precios
 data/precios.csv
+
+# CSV y log de usadas (Mercado Libre)
+data/usadas.csv
+data/usadas.log
