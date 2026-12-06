@@ -5,7 +5,7 @@
       "nombre": "HardGamers",
       "url": "https://www.hardgamers.com.ar/search?category=placas-de-video",
       "busqueda": "https://www.hardgamers.com.ar/search?text={q}",
-      "actualizado": "2026-12-05"
+      "actualizado": "2026-12-06"
     }
   },
   "precios": {
@@ -16,26 +16,6 @@
         "barata": {
           "precio": 262254,
           "url": "https://www.hardgamers.com.ar/product/acuarioInsumos:e1p61u"
-        }
-      }
-    },
-    "rx-9070-xt": {
-      "nueva": {
-        "precio": 1932600,
-        "publicaciones": 47,
-        "barata": {
-          "precio": 1648850,
-          "url": "https://www.hardgamers.com.ar/product/compufanStore:4713436175759"
-        }
-      }
-    },
-    "rtx-5070-ti": {
-      "nueva": {
-        "precio": 2715370,
-        "publicaciones": 54,
-        "barata": {
-          "precio": 2409990,
-          "url": "https://www.hardgamers.com.ar/product/venex:iwka3a"
         }
       }
     },
@@ -61,11 +41,21 @@
     },
     "rtx-3050-6gb": {
       "nueva": {
-        "precio": 561611,
-        "publicaciones": 129,
+        "precio": 562660,
+        "publicaciones": 130,
         "barata": {
           "precio": 486468,
           "url": "https://www.hardgamers.com.ar/product/acuarioInsumos:tl4f5p"
+        }
+      }
+    },
+    "rtx-5050": {
+      "nueva": {
+        "precio": 888350,
+        "publicaciones": 71,
+        "barata": {
+          "precio": 754990,
+          "url": "https://www.hardgamers.com.ar/product/venex:c0zq68"
         }
       }
     },
@@ -91,8 +81,8 @@
     },
     "rx-7600": {
       "nueva": {
-        "precio": 967692,
-        "publicaciones": 30,
+        "precio": 966183,
+        "publicaciones": 31,
         "barata": {
           "precio": 629999,
           "url": "https://www.hardgamers.com.ar/product/venex:4fy31a"
@@ -109,16 +99,6 @@
         }
       }
     },
-    "rtx-5050": {
-      "nueva": {
-        "precio": 888350,
-        "publicaciones": 73,
-        "barata": {
-          "precio": 754990,
-          "url": "https://www.hardgamers.com.ar/product/venex:c0zq68"
-        }
-      }
-    },
     "rx-9060-xt-8gb": {
       "nueva": {
         "precio": 1093726,
@@ -131,8 +111,8 @@
     },
     "rtx-5060": {
       "nueva": {
-        "precio": 1054094,
-        "publicaciones": 198,
+        "precio": 1059974,
+        "publicaciones": 197,
         "barata": {
           "precio": 865000,
           "url": "https://www.hardgamers.com.ar/product/wiztech:beqtiz"
@@ -151,7 +131,7 @@
     },
     "rtx-3060-12gb": {
       "nueva": {
-        "precio": 1025254,
+        "precio": 1031775,
         "publicaciones": 91,
         "barata": {
           "precio": 889999,
@@ -161,8 +141,8 @@
     },
     "rtx-5060-ti-8gb": {
       "nueva": {
-        "precio": 1155186,
-        "publicaciones": 302,
+        "precio": 1154584,
+        "publicaciones": 303,
         "barata": {
           "precio": 946999,
           "url": "https://www.hardgamers.com.ar/product/venex:p7reck"
@@ -171,8 +151,8 @@
     },
     "rx-9060-xt-16gb": {
       "nueva": {
-        "precio": 1282000,
-        "publicaciones": 17,
+        "precio": 1340900,
+        "publicaciones": 16,
         "barata": {
           "precio": 1099000,
           "url": "https://www.hardgamers.com.ar/product/spaceVideojuegos:qyrggh"
@@ -196,6 +176,26 @@
         "barata": {
           "precio": 1172051,
           "url": "https://www.hardgamers.com.ar/product/acuarioInsumos:e8tdel"
+        }
+      }
+    },
+    "rx-9070-xt": {
+      "nueva": {
+        "precio": 1935944,
+        "publicaciones": 49,
+        "barata": {
+          "precio": 1648850,
+          "url": "https://www.hardgamers.com.ar/product/compufanStore:4713436175759"
+        }
+      }
+    },
+    "rtx-5070-ti": {
+      "nueva": {
+        "precio": 2736152,
+        "publicaciones": 56,
+        "barata": {
+          "precio": 2409990,
+          "url": "https://www.hardgamers.com.ar/product/venex:iwka3a"
         }
       }
     },
@@ -251,8 +251,8 @@
     },
     "rtx-5090": {
       "nueva": {
-        "precio": 18868775,
-        "publicaciones": 16,
+        "precio": 18875150,
+        "publicaciones": 15,
         "barata": {
           "precio": 14500000,
           "url": "https://www.hardgamers.com.ar/product/black:223128"
