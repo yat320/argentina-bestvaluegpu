@@ -5,14 +5,14 @@
       "nombre": "HardGamers",
       "url": "https://www.hardgamers.com.ar/search?category=placas-de-video",
       "busqueda": "https://www.hardgamers.com.ar/search?text={q}",
-      "actualizado": "2026-12-24"
+      "actualizado": "2026-12-25"
     }
   },
   "precios": {
     "rtx-5060-ti-16gb": {
       "nueva": {
-        "precio": 1815879,
-        "publicaciones": 110,
+        "precio": 1821408,
+        "publicaciones": 112,
         "barata": {
           "precio": 1609999,
           "url": "https://www.hardgamers.com.ar/product/noxie:wroza8"
@@ -69,6 +69,16 @@
         }
       }
     },
+    "rtx-5050": {
+      "nueva": {
+        "precio": 919106,
+        "publicaciones": 48,
+        "barata": {
+          "precio": 799990,
+          "url": "https://www.hardgamers.com.ar/product/gezatek:5rnn2w"
+        }
+      }
+    },
     "arc-b570": {
       "nueva": {
         "precio": 623940,
@@ -82,10 +92,10 @@
     "rx-7600": {
       "nueva": {
         "precio": 810007,
-        "publicaciones": 18,
+        "publicaciones": 17,
         "barata": {
-          "precio": 654999,
-          "url": "https://www.hardgamers.com.ar/product/venex:4fy31a"
+          "precio": 660719,
+          "url": "https://www.hardgamers.com.ar/product/acuarioInsumos:7x0gnr"
         }
       }
     },
@@ -102,26 +112,16 @@
     "rtx-3050": {
       "nueva": {
         "precio": 758874,
-        "publicaciones": 21,
+        "publicaciones": 22,
         "barata": {
           "precio": 710810,
           "url": "https://www.hardgamers.com.ar/product/crosshairGaming:o6rgb5"
         }
       }
     },
-    "rtx-5050": {
-      "nueva": {
-        "precio": 919106,
-        "publicaciones": 48,
-        "barata": {
-          "precio": 799990,
-          "url": "https://www.hardgamers.com.ar/product/gezatek:5rnn2w"
-        }
-      }
-    },
     "rx-9070-xt": {
       "nueva": {
-        "precio": 2262500,
+        "precio": 2288800,
         "publicaciones": 45,
         "barata": {
           "precio": 1799999,
@@ -131,8 +131,8 @@
     },
     "rtx-5070-ti": {
       "nueva": {
-        "precio": 2899655,
-        "publicaciones": 44,
+        "precio": 2899990,
+        "publicaciones": 47,
         "barata": {
           "precio": 2525000,
           "url": "https://www.hardgamers.com.ar/product/wiztech:moev9n"
@@ -152,7 +152,7 @@
     "rtx-3060-12gb": {
       "nueva": {
         "precio": 1025740,
-        "publicaciones": 103,
+        "publicaciones": 104,
         "barata": {
           "precio": 912261,
           "url": "https://www.hardgamers.com.ar/product/crosshairGaming:50a4p5"
@@ -161,8 +161,8 @@
     },
     "rtx-5060": {
       "nueva": {
-        "precio": 1098690,
-        "publicaciones": 140,
+        "precio": 1102115,
+        "publicaciones": 143,
         "barata": {
           "precio": 929990,
           "url": "https://www.hardgamers.com.ar/product/gezatek:9hdynp"
@@ -181,8 +181,8 @@
     },
     "rtx-5060-ti-8gb": {
       "nueva": {
-        "precio": 1227646,
-        "publicaciones": 236,
+        "precio": 1226157,
+        "publicaciones": 240,
         "barata": {
           "precio": 940000,
           "url": "https://www.hardgamers.com.ar/product/portalTech:poa5xf"
@@ -231,8 +231,8 @@
     },
     "rtx-5070": {
       "nueva": {
-        "precio": 1950999,
-        "publicaciones": 160,
+        "precio": 1954676,
+        "publicaciones": 164,
         "barata": {
           "precio": 1695973,
           "url": "https://www.hardgamers.com.ar/product/silverHard:hx9wc0"
@@ -242,7 +242,7 @@
     "rtx-5080": {
       "nueva": {
         "precio": 4115829,
-        "publicaciones": 98,
+        "publicaciones": 102,
         "barata": {
           "precio": 3249990,
           "url": "https://www.hardgamers.com.ar/product/venex:p6a95d"
@@ -251,8 +251,8 @@
     },
     "rtx-5090": {
       "nueva": {
-        "precio": 18830574,
-        "publicaciones": 25,
+        "precio": 14900000,
+        "publicaciones": 9,
         "barata": {
           "precio": 13966012,
           "url": "https://www.hardgamers.com.ar/product/noxie:3xn99f"
