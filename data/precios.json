@@ -5,14 +5,14 @@
       "nombre": "HardGamers",
       "url": "https://www.hardgamers.com.ar/search?category=placas-de-video",
       "busqueda": "https://www.hardgamers.com.ar/search?text={q}",
-      "actualizado": "2026-12-28"
+      "actualizado": "2026-12-29"
     }
   },
   "precios": {
     "rx-9070-xt": {
       "nueva": {
-        "precio": 2262670,
-        "publicaciones": 42,
+        "precio": 2379964,
+        "publicaciones": 60,
         "barata": {
           "precio": 1799999,
           "url": "https://www.hardgamers.com.ar/product/venex:7ylcvq"
@@ -21,11 +21,21 @@
     },
     "rtx-5070-ti": {
       "nueva": {
-        "precio": 2945650,
-        "publicaciones": 49,
+        "precio": 2999053,
+        "publicaciones": 64,
         "barata": {
           "precio": 2575000,
           "url": "https://www.hardgamers.com.ar/product/wiztech:moev9n"
+        }
+      }
+    },
+    "rtx-5060-ti-16gb": {
+      "nueva": {
+        "precio": 1804090,
+        "publicaciones": 111,
+        "barata": {
+          "precio": 1625000,
+          "url": "https://www.hardgamers.com.ar/product/noxie:wroza8"
         }
       }
     },
@@ -49,20 +59,10 @@
         }
       }
     },
-    "rtx-5050": {
-      "nueva": {
-        "precio": 919106,
-        "publicaciones": 48,
-        "barata": {
-          "precio": 799990,
-          "url": "https://www.hardgamers.com.ar/product/gezatek:5rnn2w"
-        }
-      }
-    },
     "rtx-3050-6gb": {
       "nueva": {
-        "precio": 577800,
-        "publicaciones": 117,
+        "precio": 575507,
+        "publicaciones": 116,
         "barata": {
           "precio": 494892,
           "url": "https://www.hardgamers.com.ar/product/acuarioInsumos:tl4f5p"
@@ -129,13 +129,13 @@
         }
       }
     },
-    "rtx-5060-ti-16gb": {
+    "rtx-5050": {
       "nueva": {
-        "precio": 1806620,
-        "publicaciones": 111,
+        "precio": 930100,
+        "publicaciones": 43,
         "barata": {
-          "precio": 1620035,
-          "url": "https://www.hardgamers.com.ar/product/crosshairGaming:jc99i7"
+          "precio": 799990,
+          "url": "https://www.hardgamers.com.ar/product/gezatek:5rnn2w"
         }
       }
     },
@@ -151,8 +151,8 @@
     },
     "rtx-3060-12gb": {
       "nueva": {
-        "precio": 1022905,
-        "publicaciones": 102,
+        "precio": 1021990,
+        "publicaciones": 101,
         "barata": {
           "precio": 912261,
           "url": "https://www.hardgamers.com.ar/product/crosshairGaming:50a4p5"
@@ -161,8 +161,8 @@
     },
     "rtx-5060": {
       "nueva": {
-        "precio": 1098690,
-        "publicaciones": 116,
+        "precio": 1097380,
+        "publicaciones": 113,
         "barata": {
           "precio": 929990,
           "url": "https://www.hardgamers.com.ar/product/gezatek:9hdynp"
@@ -181,8 +181,8 @@
     },
     "rtx-5060-ti-8gb": {
       "nueva": {
-        "precio": 1226660,
-        "publicaciones": 231,
+        "precio": 1225654,
+        "publicaciones": 236,
         "barata": {
           "precio": 940000,
           "url": "https://www.hardgamers.com.ar/product/portalTech:poa5xf"
@@ -201,8 +201,8 @@
     },
     "rx-9060-xt-16gb": {
       "nueva": {
-        "precio": 1499993,
-        "publicaciones": 13,
+        "precio": 1823038,
+        "publicaciones": 29,
         "barata": {
           "precio": 1264999,
           "url": "https://www.hardgamers.com.ar/product/venex:6797a9"
@@ -211,8 +211,8 @@
     },
     "rx-9070-gre": {
       "nueva": {
-        "precio": 1420800,
-        "publicaciones": 6,
+        "precio": 1791034,
+        "publicaciones": 14,
         "barata": {
           "precio": 1283750,
           "url": "https://www.hardgamers.com.ar/product/acuarioInsumos:e8tdel"
@@ -221,8 +221,8 @@
     },
     "rx-9070": {
       "nueva": {
-        "precio": 2054856,
-        "publicaciones": 37,
+        "precio": 2066610,
+        "publicaciones": 38,
         "barata": {
           "precio": 1479992,
           "url": "https://www.hardgamers.com.ar/product/acuarioInsumos:d3u9kd"
@@ -231,18 +231,18 @@
     },
     "rtx-5070": {
       "nueva": {
-        "precio": 1949000,
-        "publicaciones": 107,
+        "precio": 1947768,
+        "publicaciones": 102,
         "barata": {
-          "precio": 1724353,
-          "url": "https://www.hardgamers.com.ar/product/crosshairGaming:roaeh5"
+          "precio": 1729988,
+          "url": "https://www.hardgamers.com.ar/product/fullh4rd:dvf5rw"
         }
       }
     },
     "rtx-5080": {
       "nueva": {
-        "precio": 4115999,
-        "publicaciones": 99,
+        "precio": 4115829,
+        "publicaciones": 98,
         "barata": {
           "precio": 3499990,
           "url": "https://www.hardgamers.com.ar/product/gezatek:tfo49p"
