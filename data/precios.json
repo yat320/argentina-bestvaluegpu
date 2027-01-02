@@ -5,7 +5,7 @@
       "nombre": "HardGamers",
       "url": "https://www.hardgamers.com.ar/search?category=placas-de-video",
       "busqueda": "https://www.hardgamers.com.ar/search?text={q}",
-      "actualizado": "2027-01-01"
+      "actualizado": "2027-01-02"
     }
   },
   "precios": {
@@ -59,23 +59,13 @@
         }
       }
     },
-    "rx-9070-xt": {
+    "rtx-5060-ti-16gb": {
       "nueva": {
-        "precio": 2408246,
-        "publicaciones": 64,
+        "precio": 1808293,
+        "publicaciones": 111,
         "barata": {
-          "precio": 1799999,
-          "url": "https://www.hardgamers.com.ar/product/venex:7ylcvq"
-        }
-      }
-    },
-    "rtx-5070-ti": {
-      "nueva": {
-        "precio": 3059490,
-        "publicaciones": 105,
-        "barata": {
-          "precio": 2579990,
-          "url": "https://www.hardgamers.com.ar/product/venex:h5gzg"
+          "precio": 1625655,
+          "url": "https://www.hardgamers.com.ar/product/crosshairGaming:m16ixf"
         }
       }
     },
@@ -91,8 +81,8 @@
     },
     "rx-7600": {
       "nueva": {
-        "precio": 815000,
-        "publicaciones": 19,
+        "precio": 816894,
+        "publicaciones": 18,
         "barata": {
           "precio": 669999,
           "url": "https://www.hardgamers.com.ar/product/venex:4fy31a"
@@ -121,8 +111,8 @@
     },
     "rtx-5050": {
       "nueva": {
-        "precio": 924449,
-        "publicaciones": 39,
+        "precio": 923142,
+        "publicaciones": 38,
         "barata": {
           "precio": 799990,
           "url": "https://www.hardgamers.com.ar/product/gezatek:5rnn2w"
@@ -141,8 +131,8 @@
     },
     "rtx-3060-12gb": {
       "nueva": {
-        "precio": 1020550,
-        "publicaciones": 99,
+        "precio": 1020625,
+        "publicaciones": 101,
         "barata": {
           "precio": 912261,
           "url": "https://www.hardgamers.com.ar/product/crosshairGaming:50a4p5"
@@ -151,8 +141,8 @@
     },
     "rtx-5060": {
       "nueva": {
-        "precio": 1102115,
-        "publicaciones": 103,
+        "precio": 1103648,
+        "publicaciones": 100,
         "barata": {
           "precio": 929990,
           "url": "https://www.hardgamers.com.ar/product/gezatek:9hdynp"
@@ -171,8 +161,8 @@
     },
     "rtx-5060-ti-8gb": {
       "nueva": {
-        "precio": 1229276,
-        "publicaciones": 228,
+        "precio": 1227691,
+        "publicaciones": 227,
         "barata": {
           "precio": 940000,
           "url": "https://www.hardgamers.com.ar/product/portalTech:poa5xf"
@@ -211,7 +201,7 @@
     },
     "rx-9070": {
       "nueva": {
-        "precio": 2051923,
+        "precio": 2044494,
         "publicaciones": 38,
         "barata": {
           "precio": 1524300,
@@ -219,30 +209,40 @@
         }
       }
     },
-    "rtx-5060-ti-16gb": {
-      "nueva": {
-        "precio": 1811862,
-        "publicaciones": 110,
-        "barata": {
-          "precio": 1625655,
-          "url": "https://www.hardgamers.com.ar/product/crosshairGaming:m16ixf"
-        }
-      }
-    },
     "rtx-5070": {
       "nueva": {
-        "precio": 1969600,
-        "publicaciones": 73,
+        "precio": 1971045,
+        "publicaciones": 72,
         "barata": {
           "precio": 1729988,
           "url": "https://www.hardgamers.com.ar/product/fullh4rd:dvf5rw"
         }
       }
     },
+    "rx-9070-xt": {
+      "nueva": {
+        "precio": 2408246,
+        "publicaciones": 64,
+        "barata": {
+          "precio": 1799999,
+          "url": "https://www.hardgamers.com.ar/product/venex:7ylcvq"
+        }
+      }
+    },
+    "rtx-5070-ti": {
+      "nueva": {
+        "precio": 3062408,
+        "publicaciones": 106,
+        "barata": {
+          "precio": 2579990,
+          "url": "https://www.hardgamers.com.ar/product/venex:h5gzg"
+        }
+      }
+    },
     "rtx-5080": {
       "nueva": {
-        "precio": 4228400,
-        "publicaciones": 121,
+        "precio": 4243823,
+        "publicaciones": 122,
         "barata": {
           "precio": 3499990,
           "url": "https://www.hardgamers.com.ar/product/gezatek:tfo49p"
